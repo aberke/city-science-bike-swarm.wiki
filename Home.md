@@ -11,6 +11,5 @@ void loop()
 {
  float x = millis() / wavelength;
  int value = waveheight + waveheight * sin (x * 2.0 * PI);
- analogWrite(ledPin,value);
-}
+ >> Write value to LED pin here <<
 ```
